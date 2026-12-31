@@ -1,25 +1,24 @@
 {
   "name": "@gibme/auto-pack",
-  "version": "22.0.3",
+  "version": "24.0.0",
   "description": "Webpack with a twist",
-  "bin": {
-    "auto-pack": "cli.js"
-  },
+  "bin": "cli.js",
   "files": [
     "dist/*",
     "cli.js"
   ],
   "license": "MIT",
+  "packageManager": "yarn@4.18.0",
   "scripts": {
     "build": "yarn build:typescript",
-    "build:docs": "./node_modules/.bin/typedoc",
-    "build:typescript": "./node_modules/.bin/tsc",
+    "build:docs": "typedoc",
+    "build:typescript": "tsc",
     "test": "yarn test:style && yarn test:typecheck && yarn test:units",
-    "test:typecheck": "./node_modules/.bin/tsc --noEmit",
+    "test:typecheck": "tsc --noEmit",
     "test:style": "yarn style",
     "test:units": "node --import tsx --test --test-timeout 120000 test/test.ts",
-    "style": "./node_modules/.bin/eslint src/**/*.ts test/**/*.ts",
-    "fix-style": "./node_modules/.bin/eslint --fix src/**/*.ts test/**/*.ts",
+    "style": "eslint src/**/*.ts test/**/*.ts",
+    "fix-style": "eslint --fix src/**/*.ts test/**/*.ts",
     "fix:style": "yarn fix-style",
     "prepublishOnly": "yarn build"
   },
@@ -31,7 +30,7 @@
     "url": "https://github.com/gibme-npm/auto-pack/issues"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=24"
   },
   "engineStrict": true,
   "author": {
@@ -39,10 +38,10 @@
     "email": "brandonlehmann@gmail.com"
   },
   "dependencies": {
-    "@gibme/logger": "^22.0.1",
+    "@gibme/logger": "^24.0.0",
     "css-loader": "^7.1.4",
     "deepmerge-ts": "^8.0.2",
-    "dotenv": "^17.4.0",
+    "dotenv": "^18.0.10",
     "expose-loader": "^5.0.1",
     "node-polyfill-webpack-plugin": "^4.1.0",
     "style-loader": "^4.0.0",
@@ -51,20 +50,13 @@
     "webpack-bundle-analyzer": "^5.3.0"
   },
   "devDependencies": {
-    "@eslint/eslintrc": "^3.3.5",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^25.5.2",
-    "@typescript-eslint/eslint-plugin": "^8.58.0",
-    "@typescript-eslint/parser": "^8.58.0",
+    "@types/node": "^24.0.0",
     "eslint": "^10.1.0",
-    "eslint-config-standard": "^17.1.0",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-n": "^17.24.0",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-promise": "^7.2.1",
     "globals": "^17.4.0",
     "tsx": "^4.21.0",
     "typedoc": "^0.28.18",
-    "typescript": "^6.0.2"
+    "typescript": "^6.0.2",
+    "typescript-eslint": "^8.79.0"
   }
 }
