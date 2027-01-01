@@ -1,6 +1,6 @@
 {
   "name": "@gibme/auto-pack",
-  "version": "24.0.1",
+  "version": "24.0.2",
   "description": "Webpack with a twist",
   "bin": "cli.js",
   "files": [
@@ -45,7 +45,7 @@
     "expose-loader": "^5.0.1",
     "node-polyfill-webpack-plugin": "^4.1.0",
     "style-loader": "^4.0.0",
-    "ts-loader": "^10.0.1",
+    "ts-loader": "^9.6.2",
     "webpack": "^5.114.5",
     "webpack-bundle-analyzer": "^5.4.3"
   },

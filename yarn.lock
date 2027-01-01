@@ -345,7 +345,7 @@ __metadata:
     globals: "npm:^17.15.1"
     node-polyfill-webpack-plugin: "npm:^4.1.0"
     style-loader: "npm:^4.0.0"
-    ts-loader: "npm:^10.0.1"
+    ts-loader: "npm:^9.6.2"
     tsx: "npm:^4.23.18"
     typedoc: "npm:^0.28.20"
     typescript: "npm:^6.0.2"
@@ -358,12 +358,12 @@ __metadata:
   linkType: soft
 
 "@gibme/logger@npm:^24.0.0":
-  version: 24.0.0
-  resolution: "@gibme/logger@npm:24.0.0"
+  version: 24.0.1
+  resolution: "@gibme/logger@npm:24.0.1"
   dependencies:
     dotenv: "npm:^18.0.10"
     winston: "npm:^3.19.0"
-  checksum: 10c0/85a84c991a4e6fe3bdc8e587bf030ac4df9d3e291df89bfe49e264c82f2f1914d1a8c3b4a7dd151565d216806bd43886dfef313ffffa6057403b89b0dfd889a4
+  checksum: 10c0/2388d5500bd6fd57d67e2edb992d30c03b69735dadf442d1124219f6dcd0e5756bd1c3aca20e4ed8fac351c183a6531c0c9a30ab0de8e15fabad9153473b29dd
   languageName: node
   linkType: hard
 
@@ -984,6 +984,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ansi-styles@npm:^4.1.0":
+  version: 4.3.0
+  resolution: "ansi-styles@npm:4.3.0"
+  dependencies:
+    color-convert: "npm:^2.0.1"
+  checksum: 10c0/895a23929da416f2bd3de7e9cb4eabd340949328ab85ddd6e484a637d8f6820d485f53933446f5291c3b760cbc488beb8e88573dd0f9c7daf83dccc8fe81b041
+  languageName: node
+  linkType: hard
+
 "argparse@npm:^2.0.1":
   version: 2.0.1
   resolution: "argparse@npm:2.0.1"
@@ -1059,12 +1068,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"baseline-browser-mapping@npm:^2.11.45":
-  version: 2.11.46
-  resolution: "baseline-browser-mapping@npm:2.11.46"
+"baseline-browser-mapping@npm:^2.11.46":
+  version: 2.11.47
+  resolution: "baseline-browser-mapping@npm:2.11.47"
   bin:
     baseline-browser-mapping: dist/cli.cjs
-  checksum: 10c0/223b326d92e2940c5ca2cd1bc339718d20179e51d8ed5c688ab4fc0b72103f8865861cae1662b36af598e206123e7a30cc3e979e5126b365f6f1046317303358
+  checksum: 10c0/8cdc984c59f29aeae1169118c1e1b7790ce7542c83294031ad0a8879939b883629e68a36f9d08987fcacdb94f16c687ec42d27baccbd906dcfdf2dde17d58898
   languageName: node
   linkType: hard
 
@@ -1182,17 +1191,17 @@ __metadata:
   linkType: hard
 
 "browserslist@npm:^4.28.1":
-  version: 4.30.0
-  resolution: "browserslist@npm:4.30.0"
+  version: 4.30.1
+  resolution: "browserslist@npm:4.30.1"
   dependencies:
-    baseline-browser-mapping: "npm:^2.11.45"
+    baseline-browser-mapping: "npm:^2.11.46"
     caniuse-lite: "npm:^1.0.30001835"
-    electron-to-chromium: "npm:^1.5.513"
-    node-releases: "npm:^2.0.70"
-    update-browserslist-db: "npm:^1.4.0"
+    electron-to-chromium: "npm:^1.5.517"
+    node-releases: "npm:^2.0.72"
+    update-browserslist-db: "npm:^1.4.1"
   bin:
     browserslist: cli.js
-  checksum: 10c0/87264522d89744c2078ec23130ecde05a666cf2460e26e5a6f510f7208686ea5ab26d7302bdd4bbfca38dfeff844608028f9ac9716fa9ce5a06ff4c01e6a18b8
+  checksum: 10c0/ebab56e703eaa447e744ab8ac9a7fc55b53838fd4db18417875960d400748a6c27f51172f1847b811a99335d633c55febbb789d2da4416b49dfe9a253713e40e
   languageName: node
   linkType: hard
 
@@ -1279,6 +1288,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"chalk@npm:^4.1.0":
+  version: 4.1.2
+  resolution: "chalk@npm:4.1.2"
+  dependencies:
+    ansi-styles: "npm:^4.1.0"
+    supports-color: "npm:^7.1.0"
+  checksum: 10c0/4a3fef5cc34975c898ffe77141450f679721df9dde00f6c304353fa9c8b571929123b26a0e4617bde5018977eb655b31970c297b91b63ee83bb82aeb04666880
+  languageName: node
+  linkType: hard
+
 "chrome-trace-event@npm:^1.0.2":
   version: 1.0.4
   resolution: "chrome-trace-event@npm:1.0.4"
@@ -1297,6 +1316,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"color-convert@npm:^2.0.1":
+  version: 2.0.1
+  resolution: "color-convert@npm:2.0.1"
+  dependencies:
+    color-name: "npm:~1.1.4"
+  checksum: 10c0/37e1150172f2e311fe1b2df62c6293a342ee7380da7b9cfdba67ea539909afbd74da27033208d01d6d5cfc65ee7868a22e18d7e7648e004425441c0f8a15a7d7
+  languageName: node
+  linkType: hard
+
 "color-convert@npm:^3.1.3":
   version: 3.1.3
   resolution: "color-convert@npm:3.1.3"
@@ -1310,6 +1338,13 @@ __metadata:
   version: 2.1.1
   resolution: "color-name@npm:2.1.1"
   checksum: 10c0/6a1096d761b84ad18bdf1464d449800dbb1e613c914aafd9551514884f5e0cc47b5478fea32048188ec7a28424c6ded55fd4a81f39ca351e2ca4dd7729e05128
+  languageName: node
+  linkType: hard
+
+"color-name@npm:~1.1.4":
+  version: 1.1.4
+  resolution: "color-name@npm:1.1.4"
+  checksum: 10c0/a1a3f914156960902f46f7f56bc62effc6c94e84b2cae157a526b1c1f74b677a47ec602bf68a61abfa2b42d15b7c5651c6dbe72a43af720bc588dff885b10f95
   languageName: node
   linkType: hard
 
@@ -1562,10 +1597,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron-to-chromium@npm:^1.5.513":
-  version: 1.5.517
-  resolution: "electron-to-chromium@npm:1.5.517"
-  checksum: 10c0/bc84bd10d0d391a977197ad37eb033334638f4fca539fff4b6efb5389b05c9c20696bfc47863dae512408e054717f492f968407d3196c65b18a3b6d27cad0988
+"electron-to-chromium@npm:^1.5.517":
+  version: 1.5.518
+  resolution: "electron-to-chromium@npm:1.5.518"
+  checksum: 10c0/96d69f1cfca499094713b098023efe54fd8f5ed3a8f03809146946d60825fbf80b7f05e8b4d73b2bad0323f9f1c3aae0b20f460d6d2cb91215eaa23c8f6dec54
   languageName: node
   linkType: hard
 
@@ -1592,12 +1627,12 @@ __metadata:
   linkType: hard
 
 "enhanced-resolve@npm:^5.27.2":
-  version: 5.27.3
-  resolution: "enhanced-resolve@npm:5.27.3"
+  version: 5.28.0
+  resolution: "enhanced-resolve@npm:5.28.0"
   dependencies:
     graceful-fs: "npm:^4.2.4"
     tapable: "npm:^2.3.3"
-  checksum: 10c0/6eb5548c36ce22557ff30a1f59cd78cb8c72e98cc64f61fc93e360d772b004dbd84d73ae4b32da9583527be0dfe8385d01cedd55819891b616aa06108fdbcbea
+  checksum: 10c0/42b4c24f81a93e8f7c5bb7a775b69790e30f07b8e48ca80b199da160329275faa3dd689ce281a568a15acc3baefd1e1670497b50896bab8f275775b1273ebe9f
   languageName: node
   linkType: hard
 
@@ -2233,9 +2268,9 @@ __metadata:
   linkType: hard
 
 "ignore@npm:^7.0.5":
-  version: 7.0.18
-  resolution: "ignore@npm:7.0.18"
-  checksum: 10c0/7aaf2c46f9cc1f5324025e649dddb523c831ed7b0d24c7559b46e6c44cd950b411d362d443cdc6834987bb0a6574ef44c4bee23b587d55b698cbc69ea37dcfb7
+  version: 7.0.19
+  resolution: "ignore@npm:7.0.19"
+  checksum: 10c0/bb90b254a456a556d54e942fec77231cff2e60c4b7e9b3c313f7d76f88419828111c298a89627900ef744c1464c7b70843a74fe4c077b7524c5697c852674772
   languageName: node
   linkType: hard
 
@@ -2570,8 +2605,8 @@ __metadata:
   linkType: hard
 
 "minimizer-webpack-plugin@npm:^5.16.3":
-  version: 5.16.3
-  resolution: "minimizer-webpack-plugin@npm:5.16.3"
+  version: 5.17.0
+  resolution: "minimizer-webpack-plugin@npm:5.17.0"
   dependencies:
     jest-worker: "npm:^27.4.5"
     schema-utils: "npm:^4.8.5"
@@ -2611,7 +2646,7 @@ __metadata:
       optional: true
     uglify-js:
       optional: true
-  checksum: 10c0/96ff3789def475664d3d185ff6c57a482b93e2c403fdf22161306769116aafb532fec4d496926fb3b6aebc1906824b6032765cd715e35404a8a756c80864b217
+  checksum: 10c0/66276213916f1dc1c5cbe39b58552b5eb74bfa4b4db5989a02ff35678895b74e009e7fcf3799e2ae8c92e7f0abb6c48205444be15326c8c2538d6887fb533f16
   languageName: node
   linkType: hard
 
@@ -2677,7 +2712,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-releases@npm:^2.0.70":
+"node-releases@npm:^2.0.72":
   version: 2.0.72
   resolution: "node-releases@npm:2.0.72"
   checksum: 10c0/a74730aceec76720c30cc1229255d09ad6fa33e3ac51abe00b6b3f85789d283de661c8c7f309bc730cff05c984badf965ec37f97fa5df81c4fcb90514a897a77
@@ -3360,10 +3395,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map@npm:^0.8.0":
-  version: 0.8.0
-  resolution: "source-map@npm:0.8.0"
-  checksum: 10c0/fd2a5b81a1bf40f6155592f19c44abb46fc75b0f0f9473dd40c665b6f3866516a26218dad3d76b58b8b3e44560f3ab2191a837e1ce6631987e51a2db2e1cac56
+"source-map@npm:^0.7.4":
+  version: 0.7.6
+  resolution: "source-map@npm:0.7.6"
+  checksum: 10c0/59f6f05538539b274ba771d2e9e32f6c65451982510564438e048bc1352f019c6efcdc6dd07909b1968144941c14015c2c7d4369fb7c4d7d53ae769716dcc16c
   languageName: node
   linkType: hard
 
@@ -3423,6 +3458,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"supports-color@npm:^7.1.0":
+  version: 7.2.0
+  resolution: "supports-color@npm:7.2.0"
+  dependencies:
+    has-flag: "npm:^4.0.0"
+  checksum: 10c0/afb4c88521b8b136b5f5f95160c98dee7243dc79d5432db7efc27efb219385bbc7d9427398e43dd6cc730a0f87d5085ce1652af7efbe391327bc0a7d0f7fc124
+  languageName: node
+  linkType: hard
+
 "supports-color@npm:^8.0.0":
   version: 8.1.1
   resolution: "supports-color@npm:8.1.1"
@@ -3447,9 +3491,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.2.3
-  resolution: "tar@npm:8.2.3"
-  checksum: 10c0/a77d440c82e2bca987b5213d13d93cf631f8b907fc96acdc304d8ff0edb195ab37f042c891bd45f7fe9ce82c692c8ee04f2c7bdb9f370d47e70fbe827a3cc2aa
+  version: 8.2.4
+  resolution: "tar@npm:8.2.4"
+  checksum: 10c0/4b5a94435b661e0f84e56712d53c89bd8d15d6c51f39d92095a41a8a67c6f59c95402ecce1c9089b6976b749fd5216b2d633c43b46770a39c423e6e8a37840da
   languageName: node
   linkType: hard
 
@@ -3527,21 +3571,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ts-loader@npm:^10.0.1":
-  version: 10.0.1
-  resolution: "ts-loader@npm:10.0.1"
+"ts-loader@npm:^9.6.2":
+  version: 9.6.2
+  resolution: "ts-loader@npm:9.6.2"
   dependencies:
-    picocolors: "npm:^1.1.1"
+    chalk: "npm:^4.1.0"
     picomatch: "npm:^4.0.0"
-    source-map: "npm:^0.8.0"
+    source-map: "npm:^0.7.4"
   peerDependencies:
     loader-utils: "*"
-    typescript: ">=7.1.2 || >=7.2.0-0"
+    typescript: "*"
     webpack: ^4.0.0 || ^5.0.0
   peerDependenciesMeta:
     loader-utils:
       optional: true
-  checksum: 10c0/4734a162edeecc81c083eab09dedad5adf81dd7c88ae9037a1ccd4567542ec3f583be56b64e73d63384febd9b51756bae72eda8afdc79dbfa05d45bb31d199a0
+  checksum: 10c0/6102336ee598124249e07cce6bb3d4ee0586f962697b7388d1957296a2c7d5164b95757797db237bdb7b8f0c5a52d2f22ca5013d3337823d8e9e0e731ce03c67
   languageName: node
   linkType: hard
 
@@ -3667,7 +3711,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"update-browserslist-db@npm:^1.4.0":
+"update-browserslist-db@npm:^1.4.1":
   version: 1.4.1
   resolution: "update-browserslist-db@npm:1.4.1"
   dependencies:
@@ -3728,11 +3772,11 @@ __metadata:
   linkType: hard
 
 "watchpack@npm:^2.6.4":
-  version: 2.8.1
-  resolution: "watchpack@npm:2.8.1"
+  version: 2.9.2
+  resolution: "watchpack@npm:2.9.2"
   dependencies:
     graceful-fs: "npm:^4.1.2"
-  checksum: 10c0/2811b870ffaa24abf472b8f9225a423e55b97f96024ff7a0dcfb7afee69ae4e07b87d41b1dc31ce5d6b64afd213e23438f1f1474217d5fbdb2cfa199d91eb500
+  checksum: 10c0/666a475dca4b9296f547b87ef0e9327b759c65ef98ddc57c24f64f911d1d9decf5e4e9dd863e67df217bb25160cfef5b366ef9ef9cc65e2c8e4838b5f32ef3d6
   languageName: node
   linkType: hard
 
